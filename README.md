@@ -34,6 +34,36 @@ The ultimate idea is to create an interconnected collection of games, with the R
 
 ---
 
+<details>
+<summary>  🧮 Some statistics </summary>
+
+**Version ?.??** // TODO doublecheck
+
+#### Lines of Code * Optolith Engine
+
+bash
+
+```bash
+find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.h" -exec cat {} + | wc -l
+find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.c" -exec cat {} + | wc -l
+find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.cpp" -exec cat {} + | wc -l
+find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.js" -exec cat {} + | wc -l
+find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.html" -exec cat {} + | wc -l
+```
+
+| File type | Lines |
+| --- | --- |
+| `.h` | 9,400 |
+| `.c` | 69,728 |
+| `.cpp` | 874 |
+| `.js` | 257 |
+| `.html` | 58 |
+| **Total** | **80,317** |
+
+</details>
+
+---
+
 ## 🎮 Games of the Optolith Engine
 
 The engine currently contains several games at different stages of development.
