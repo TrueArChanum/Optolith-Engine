@@ -20,7 +20,7 @@ Rather than treating every game as an entirely separate application, Optolith in
 
 Imagine exploring a house in an RPG:
 
-- A chessboard sits on a table. Interacting with it launches **Twilight Chess**.
+- A chessboard sits on a table. Interacting with it launches [**Twilight Chess**](https://github.com/TrueArChanum/chess.pno).
 - A SEGA Genesis console stands in a corner. Interacting with it launches [**Hyperwurm is back!**](https://github.com/TrueArChanum/Hyperwurm-is-back)
 - Other objects, locations and interactions can lead to entirely different games.
 
