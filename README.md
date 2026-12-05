@@ -95,7 +95,7 @@ The engine currently contains several games at different stages of development.
 | [**Ruinrunners: Shaia**](https://note.com/picopico68000/n/nd7d90cb7d890?sub_rt=share_pb) | Metroidvania | Incomplete |
 | **Death Metzler** | Doom-like 2.5D FPS | Incomplete |
 | [**Twilight Chess**](https://github.com/TrueArChanum/chess.pno) | Chess | Complete |
-| **Kingdom Game** | Sort The Court-like | Incomplete |
+| **Kingdom Game** | [**Sort The Court-like**](https://graebor.itch.io/sort-the-court) | Incomplete |
 | **Slotmachine Game** | Slot machine simulator | Complete · Primitive |
 | **Clanker Coin** | Stock market simulator | Complete · Primitive |
 | **RPG Game** | 2D top-down real-time RPG | Incomplete |
