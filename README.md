@@ -242,9 +242,17 @@ Optolith Engine is proprietary software.
 
 All rights to the engine and its original source code are reserved by the author.
 
+See [LICENSE.txt](LICENSE.txt) for the applicable terms.
+
 Third-party libraries retain their respective licenses and copyrights. Refer to the accompanying license documentation for details.
 
-See [LICENSE.txt](LICENSE.txt) for the applicable terms.
+[Credits.txt](Credits.txt)
+[LICENSE.Electron.txt](LICENSE.Electron.txt)
+[LICENSE.GLEW..txt](LICENSE.GLEW..txt) // ? typo ? xD
+[LICENSE.SDL2..txt](LICENSE.SDL2..txt)
+[LICENSE.Shaia.txt](LICENSE.Shaia.txt)
+[LICENSES.LZ4.txt](LICENSES.LZ4.txt)
+
 
 ---
 
