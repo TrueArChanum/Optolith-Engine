@@ -34,10 +34,18 @@ The ultimate idea is to create an interconnected collection of games, with the R
 
 ---
 
+## Source Code Availability  // TODO clean up & upload stuff...
+
+The Optolith Engine source code is currently not publicly distributed.
+
+This repository serves as the official public project page and development overview.
+
+---
+
 <details>
 <summary>  🧮 Some statistics </summary>
 
-**Optolith-Engine Version 0.31**
+**Optolith-Engine Version 0.31** //TODO: properly generated report via "cloc".
 
 #### Lines of Code * Optolith Engine
 
@@ -186,7 +194,7 @@ The current codebase includes:
 - Asset loading and management
 - Custom editors and development tools
 - Integrated game-specific systems
-- optional: can use "emscripten" to e.g. run a game as HTML5 WASM inside a Browser.
+- Optional Emscripten support for browser-based WebAssembly builds
 
 The engine has grown considerably over time, with individual games sharing the underlying environment.
 
