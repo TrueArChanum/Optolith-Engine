@@ -66,6 +66,23 @@ find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.html" -exec cat {} 
 
 ## 🎮 Games of the Optolith Engine
 
+https://github.com/user-attachments/assets/c90a9289-14a2-4bc3-b6c1-bcde87e3e6c9
+
+---
+
+**Development Preview / Disclaimer**
+
+Optolith Engine is currently under development. 🏗️
+
+Some visual assets shown in this preview are temporary placeholders originating from third-party games (including Shining Force). 
+They are not original assets of Optolith Engine and are intended to be replaced with original artwork in future development.
+
+All respective third-party copyrights and trademarks remain with their original owners.
+
+This video is intended solely as a demonstration of the engine's current development progress.
+
+---
+
 The engine currently contains several games at different stages of development.
 
 | Game | Genre | Status |
