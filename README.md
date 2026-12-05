@@ -132,14 +132,14 @@ For example:
                            |
              +-------------+-------------+
              |             |             |
-           House         Arcade        Other
+           House         NPCs         Other
              |             |          Locations
-        +----+----+        |
-        |         |        |
-     Chessboard  SEGA    Other Games
-        |       Console
-        |         |
-   Twilight    Hyperwurm
+        +----+----+        |             |
+        |         |        |           Shaia
+     Chessboard  SEGA    SlotMachine   or
+        |       Console  or            DeathMetzler
+        |         |      ClankerCoin
+   Twilight    Hyperwurm Minigames
     Chess      is back!
 ```
 
