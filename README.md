@@ -151,11 +151,11 @@ For example:
                            |
                      RPG GAME WORLD
                            |
-             +-------------+-------------+
-             |             |             |
-           House         NPCs         Other
-             |             |          Locations
-        +----+----+        |             |
+             +-------------+-------------+-------------+
+             |             |             |             |
+           House         NPCs          Other         NPC wants stuff
+             |             |           Locations       |
+        +----+----+        |             |           Kingdom-Minigame
         |         |        |           Shaia
      Chessboard  SEGA    SlotMachine   or
         |       Console  or            DeathMetzler
