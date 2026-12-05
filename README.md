@@ -1,0 +1,215 @@
+# ⛛ Optolith Engine
+
+<p align="center">
+  <strong>A world of games within a world of games.</strong>
+</p>
+
+<p align="center">
+  <strong>UNDER CONSTRUCTION</strong>
+  <br>
+  Development currently paused.
+</p>
+
+---
+
+## What is Optolith Engine?
+
+**Optolith Engine** is a custom-built game engine and development environment designed to bring multiple independent games together into one interconnected experience.
+
+Rather than treating every game as an entirely separate application, Optolith integrates its games into a shared environment.
+
+Imagine exploring a house in an RPG:
+
+- A chessboard sits on a table. Interacting with it launches **Twilight Chess**.
+- A SEGA Genesis console stands in a corner. Interacting with it launches **Hyperwurm is back!**
+- Other objects, locations and interactions can lead to entirely different games.
+
+Each game has its own mechanics, identity and gameplay, yet they coexist within the same engine.
+
+The ultimate idea is to create an interconnected collection of games, with the RPG serving as the central hub that connects them all.
+
+**One engine. Multiple games. One interconnected world.**
+
+---
+
+## 🎮 Games of the Optolith Engine
+
+The engine currently contains several games at different stages of development.
+
+| Game | Genre | Status |
+|---|---|---|
+| **Hyperwurm is back!** | Snake-like arcade game | Complete |
+| **Ruinrunners: Shaia** | Metroidvania | Incomplete |
+| **Death Metzler** | Doom-like 2.5D FPS | Incomplete |
+| **Twilight Chess** | Chess | Complete |
+| **Kingdom Game** | Sort The Court-like | Incomplete |
+| **Slotmachine Game** | Slot machine simulator | Complete · Primitive |
+| **Clanker Coin** | Stock market simulator | Complete · Primitive |
+| **RPG Game** | 2D top-down real-time RPG | Incomplete |
+
+### A closer look
+
+**Hyperwurm is back!**
+
+A V12-powered, snake-like arcade game. The game is complete and available on Steam and itch.io.
+
+**Ruinrunners: Shaia**
+
+A Metroidvania adventure currently under development.
+
+**Death Metzler**
+
+A Doom-inspired 2.5D first-person shooter.
+
+**Twilight Chess**
+
+A chess game featuring multiple AI difficulty levels. Its adapted engine components have also made their way into a standalone Penetrizzel Native Object (.pno) version.
+
+**Kingdom Game**
+
+A kingdom-management game inspired by *Sort The Court!*.
+
+**Slotmachine Game**
+
+A functional, albeit primitive, slot machine simulator.
+
+**Clanker Coin**
+
+A stock market simulation game. Currently functional, but still primitive.
+
+**RPG Game**
+
+A 2D top-down, real-time RPG featuring a unique, wound-based combat system.
+
+The RPG is intended to be the central experience connecting the other games.
+
+---
+
+## 🧩 An interconnected gaming experience
+
+One of the defining concepts behind Optolith Engine is that its games aren't necessarily isolated experiences.
+
+They can be accessed from within one another.
+
+For example:
+
+```text
+                    OPTOLITH ENGINE
+                           |
+                     RPG GAME WORLD
+                           |
+             +-------------+-------------+
+             |             |             |
+           House         Arcade        Other
+             |             |          Locations
+        +----+----+        |
+        |         |        |
+     Chessboard  SEGA    Other Games
+        |       Console
+        |         |
+   Twilight    Hyperwurm
+    Chess      is back!
+```
+
+The player doesn't necessarily need to exit the current game and launch another executable.
+
+Instead, the game world itself can provide access to other experiences.
+
+This is the foundation of the interconnected-game concept.
+
+---
+
+## 🛠️ Technology
+
+Optolith Engine is a custom-developed engine rather than a game built around an off-the-shelf engine.
+
+The current codebase includes:
+
+- C and C++ components
+- SDL2 and its associated multimedia libraries
+- OpenGL rendering
+- Custom game-state management
+- Custom gameplay systems and mechanics
+- Asset loading and management
+- Custom editors and development tools
+- Integrated game-specific systems
+
+The engine has grown considerably over time, with individual games sharing the underlying environment.
+
+---
+
+## 🚧 Development Status
+
+<blockquote>
+  **Development currently paused.**
+
+  Optolith Engine is temporarily on hold while development efforts are focused on the Penetrizzel operating system.
+</blockquote>
+
+This does not mean the project is abandoned.
+
+The existing codebase and its games represent an ongoing long-term project.
+
+### Future plans
+
+The current development roadmap includes:
+
+- [ ] Resume active engine development.
+- [ ] Continue development of unfinished games.
+- [ ] Expand the interconnected RPG experience.
+- [ ] Improve the existing engine architecture and tools.
+- [ ] Polish currently primitive game implementations.
+- [ ] Convert individual games into standalone applications.
+- [ ] Explore porting Optolith Engine to the Penetrizzel operating system as a native `.pno` application.
+
+### The Penetrizzel connection
+
+One particularly ambitious future goal is to port Optolith Engine itself to **Penetrizzel**.
+
+The intention is to eventually have the engine run natively on the custom operating system, packaged as a Penetrizzel Native Object (`.pno`).
+
+This would bring the Optolith ecosystem and Penetrizzel closer together.
+
+---
+
+## 📦 Standalone Games
+
+Although the games are currently integrated into Optolith Engine, the long-term intention is to make individual games available as standalone applications wherever practical.
+
+This means that games such as Hyperwurm is back! and Twilight Chess can exist independently of the larger interconnected experience.
+
+The integrated RPG experience, however, remains a central part of the engine's original vision.
+
+---
+
+## 📜 License
+
+Optolith Engine is proprietary software.
+
+All rights to the engine and its original source code are reserved by the author.
+
+Third-party libraries retain their respective licenses and copyrights. Refer to the accompanying license documentation for details.
+
+See [LICENSE](LICENSE) for the applicable terms.
+
+---
+
+## 👤 Author
+
+**ArChanum / TrueArChanum**
+
+Independent software and game developer.
+
+Optolith Engine is a long-term personal project, developed alongside the Penetrizzel operating system and its native application ecosystem.
+
+---
+
+<p align="center">
+  <strong>OPTOLITH ENGINE</strong>
+  <br>
+  <em>One engine. Multiple games. One interconnected world.</em>
+  <br><br>
+  ⛛
+</p>
+
+**More documentation and project information will follow as development resumes.**
