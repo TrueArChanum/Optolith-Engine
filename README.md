@@ -218,7 +218,7 @@ The current development roadmap includes:
 
 ### The Penetrizzel connection
 
-One particularly ambitious future goal is to port Optolith Engine itself to **Penetrizzel**.
+One particularly ambitious future goal is to port Optolith Engine itself to [**Penetrizzel**](https://github.com/TrueArChanum/Penetrizzel).
 
 The intention is to eventually have the engine run natively on the custom operating system, packaged as a Penetrizzel Native Object (`.pno`).
 
