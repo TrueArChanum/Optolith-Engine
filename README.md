@@ -37,7 +37,7 @@ The ultimate idea is to create an interconnected collection of games, with the R
 <details>
 <summary>  🧮 Some statistics </summary>
 
-**Version ?.??** // TODO doublecheck
+**Optolith-Engine Version 0.31**
 
 #### Lines of Code * Optolith Engine
 
