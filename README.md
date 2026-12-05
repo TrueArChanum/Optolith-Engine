@@ -79,6 +79,8 @@ All respective third-party copyrights and trademarks remain with their original 
 
 This video is intended solely as a demonstration of the engine's current development progress.
 
+//NOTE: no cuts were made in this video!
+
 ---
 
 https://github.com/user-attachments/assets/c90a9289-14a2-4bc3-b6c1-bcde87e3e6c9
