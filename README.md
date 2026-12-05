@@ -230,7 +230,7 @@ See [LICENSE.txt](LICENSE.txt) for the applicable terms.
 
 **ArChanum / TrueArChanum**
 
-Independent software and game developer.
+Independent Noob Kernel Developer & F-Tier Game Developer.
 
 Optolith Engine is a long-term personal project, developed alongside the Penetrizzel operating system and its native application ecosystem.
 
