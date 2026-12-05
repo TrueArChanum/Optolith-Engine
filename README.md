@@ -206,6 +206,12 @@ The engine has grown considerably over time, with individual games sharing the u
   **Development currently paused.**
 
   Optolith Engine is temporarily on hold while development efforts are focused on the Penetrizzel operating system.
+
+  (...until i get rich, and can afford a 500$ per month plan for ChatGPT, 
+so GPT-6 Astra shall continue the development, while running wild on a separate PC, with full control over it 
+[--sandbox danger-full-access, --dangerously-bypass-approvals-and-sandbox, --ask-for-approval never], 
+while i continue developing Penetrizzel).
+
 </blockquote>
 
 This does not mean the project is abandoned.
