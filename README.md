@@ -12,7 +12,7 @@
 
 ---
 
-## What is Optolith Engine?
+## ❓ What is Optolith Engine?
 
 **Optolith Engine** is a custom-built game engine and development environment designed to bring multiple independent games together into one interconnected experience.
 
@@ -34,7 +34,7 @@ The ultimate idea is to create an interconnected collection of games, with the R
 
 ---
 
-## Source Code Availability  // TODO clean up & upload stuff...
+## 📰 Source Code Availability  // TODO clean up & upload stuff...
 
 The Optolith Engine source code is currently not publicly distributed.
 
@@ -110,35 +110,35 @@ The engine currently contains several games at different stages of development.
 
 ### A closer look
 
-**Hyperwurm is back!**
+🪱 **Hyperwurm is back!**
 
 A V12-powered, snake-like arcade game. The game is complete and available on Steam and itch.io.
 
-**Ruinrunners: Shaia**
+👠 **Ruinrunners: Shaia**
 
 A Metroidvania adventure currently under development.
 
-**Death Metzler**
+🪓 **Death Metzler**
 
 A Doom-inspired 2.5D first-person shooter.
 
-**Twilight Chess**
+♟️ **Twilight Chess**
 
 A chess game featuring multiple AI difficulty levels. Its adapted engine components have also made their way into a standalone Penetrizzel Native Object (.pno) version.
 
-**Kingdom Game**
+👑 **Kingdom Game**
 
 A kingdom-management game inspired by *Sort The Court!*.
 
-**Slotmachine Game**
+🎰 **Slotmachine Game**
 
 A functional, albeit primitive, slot machine simulator.
 
-**Clanker Coin**
+🪙 **Clanker Coin**
 
 A stock market simulation game. Currently functional, but still primitive.
 
-**RPG Game**
+⚔️ **RPG Game**
 
 A 2D top-down, real-time RPG featuring a unique, wound-based combat system.
 
