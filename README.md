@@ -66,8 +66,6 @@ find ~/Desktop/Optolith_Engine/ -maxdepth 1 -type f -name "*.html" -exec cat {} 
 
 ## 🎮 Games of the Optolith Engine
 
-https://github.com/user-attachments/assets/c90a9289-14a2-4bc3-b6c1-bcde87e3e6c9
-
 ---
 
 **Development Preview / Disclaimer**
@@ -80,6 +78,10 @@ They are not original assets of Optolith Engine and are intended to be replaced 
 All respective third-party copyrights and trademarks remain with their original owners.
 
 This video is intended solely as a demonstration of the engine's current development progress.
+
+---
+
+https://github.com/user-attachments/assets/c90a9289-14a2-4bc3-b6c1-bcde87e3e6c9
 
 ---
 
