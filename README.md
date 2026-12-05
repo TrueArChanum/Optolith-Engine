@@ -91,10 +91,10 @@ The engine currently contains several games at different stages of development.
 
 | Game | Genre | Status |
 |---|---|---|
-| **Hyperwurm is back!** | Snake-like arcade game | Complete |
+| [**Hyperwurm is back!**](https://github.com/TrueArChanum/Hyperwurm-is-back) | Snake-like arcade game | Complete |
 | [**Ruinrunners: Shaia**](https://note.com/picopico68000/n/nd7d90cb7d890?sub_rt=share_pb) | Metroidvania | Incomplete |
 | **Death Metzler** | Doom-like 2.5D FPS | Incomplete |
-| **Twilight Chess** | Chess | Complete |
+| [**Twilight Chess**](https://github.com/TrueArChanum/chess.pno) | Chess | Complete |
 | **Kingdom Game** | Sort The Court-like | Incomplete |
 | **Slotmachine Game** | Slot machine simulator | Complete · Primitive |
 | **Clanker Coin** | Stock market simulator | Complete · Primitive |
