@@ -92,7 +92,7 @@ The engine currently contains several games at different stages of development.
 | Game | Genre | Status |
 |---|---|---|
 | **Hyperwurm is back!** | Snake-like arcade game | Complete |
-| **Ruinrunners: Shaia** | Metroidvania | Incomplete |
+| [**Ruinrunners: Shaia**](https://note.com/picopico68000/n/nd7d90cb7d890?sub_rt=share_pb) | Metroidvania | Incomplete |
 | **Death Metzler** | Doom-like 2.5D FPS | Incomplete |
 | **Twilight Chess** | Chess | Complete |
 | **Kingdom Game** | Sort The Court-like | Incomplete |
