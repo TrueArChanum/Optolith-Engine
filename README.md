@@ -1,4 +1,4 @@
-# ⛛ Optolith Engine
+# ⛧ Optolith Engine
 
 <p align="center">
   <strong>A world of games within a world of games.</strong>
@@ -209,7 +209,7 @@ Optolith Engine is a long-term personal project, developed alongside the Penetri
   <br>
   <em>One engine. Multiple games. One interconnected world.</em>
   <br><br>
-  ⛛
+  ⛧
 </p>
 
 **More documentation and project information will follow as development resumes.**
