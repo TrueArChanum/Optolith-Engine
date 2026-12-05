@@ -178,7 +178,7 @@ Optolith Engine is a custom-developed engine rather than a game built around an 
 
 The current codebase includes:
 
-- C (and minimal C++ components; mostly for the STEAM-API wrapper, cause... n1 can understand C++ ...)
+- C (and minimal C++ components; mostly for the STEAM-API wrapper, 'cause... n1 can rly understand C++, right? ...)
 - SDL2 and its associated multimedia libraries  //NOTE: did not up to SDL3, yet, cause i am lazy...
 - OpenGL rendering (GLEW)
 - Custom game-state management
