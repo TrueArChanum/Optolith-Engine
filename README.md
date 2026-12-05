@@ -222,7 +222,7 @@ All rights to the engine and its original source code are reserved by the author
 
 Third-party libraries retain their respective licenses and copyrights. Refer to the accompanying license documentation for details.
 
-See [LICENSE](LICENSE) for the applicable terms.
+See [LICENSE.txt](LICENSE.txt) for the applicable terms.
 
 ---
 
