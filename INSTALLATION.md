@@ -6,7 +6,7 @@
 [Optolith-Engine/Optolith_Engine](https://github.com/TrueArChanum/Optolith-Engine/tree/main/Optolith_Engine)
 
 
-### B) Download the Asset.pak: ###
+### B) Download the Assets.pak: ###
 
 **[🦠 ☢️ Download the latest release](https://github.com/TrueArChanum/Optolith-Engine/releases/latest)**
 
