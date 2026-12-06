@@ -6,7 +6,7 @@
 <p align="center">
   🚧 <strong>**UNDER CONSTRUCTION**</strong> 🏗️
   <br>
-  Development currently paused.
+> Development currently paused.
 </p>
 
 ---
