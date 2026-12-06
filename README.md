@@ -109,7 +109,7 @@ The engine currently contains several games at different stages of development.
 ---
 
 <details>
-<summary>  🔍 A closer look... *click to expand* </summary>
+<summary>  🔍 A closer look... </summary>
 
 🪱 **Hyperwurm is back!**
 
@@ -150,7 +150,7 @@ The RPG is intended to be the central experience connecting the other games.
 ---
 
 <details>
-<summary>  🧩 An interconnected gaming experience *click to expand* </summary>
+<summary>  🧩 An interconnected gaming experience </summary>
 
 One of the defining concepts behind Optolith Engine is that its games aren't necessarily isolated experiences.
 
