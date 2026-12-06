@@ -14,7 +14,7 @@ Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Eng
 
 ### C) Install dependencies, if u wanna build it: ###
 
-e.g.
+e.g. on Arch Linux (btw.):
 
 ```bash
 sudo pacman -S sdl2 sdl2_mixer sdl2_ttf sdl2_image
