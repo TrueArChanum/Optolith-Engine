@@ -148,6 +148,8 @@ or
 
 ./Optolith.exe
 
+//NOTE: when u use [WINE](https://github.com/wine-mirror), the "Optolith.exe" will work fine on e.g. Arch Linux too!
+
 ---
 
 ⛧ Best regards,
