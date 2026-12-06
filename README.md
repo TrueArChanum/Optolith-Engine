@@ -201,7 +201,7 @@ WASD or Arrow Keys to move around.
 - **K** → Hold to RUN
 - **SPACE** → Jump
 
-> //NOTE: Shaja can do "Shinespark" (RUN until full speed, then crouch to charge)
+> //NOTE: Shaia can do "Shinespark" (RUN until full speed, then crouch to charge)
 > and some other Super-Metroid "Tricks" (e.g. Walljump).
 
 ### 🖱️ Mouse
