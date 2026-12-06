@@ -14,7 +14,7 @@ Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Eng
 
 ### C) Install dependencies, if u wanna build it: ###
 
-e.g. on Arch Linux (btw.):
+> //NOTE: e.g. on Arch Linux (btw.):
 
 ```bash
 sudo pacman -S sdl2 sdl2_mixer sdl2_ttf sdl2_image
@@ -128,7 +128,7 @@ Open a Terminal in the ROOT-folder an run:
 
 ## 🐧 RUN on Linux
 
-//NOTE: do not forget to make the "run.sh" executable!
+> //NOTE: do not forget to make the "run.sh" executable!
 
 ```bash
 ./run.sh
@@ -140,7 +140,7 @@ or
 ./Optolith
 ```
 
-//If u were able to fix Linux-ABI-Hell...
+> // ...if u were able to fix Linux-ABI-Hell...
 
 ---
 
@@ -148,7 +148,7 @@ or
 
 ./Optolith.exe
 
-//NOTE: when u use [WINE](https://github.com/wine-mirror), the "Optolith.exe" will work fine on e.g. Arch Linux too!
+> //NOTE: when u use [WINE](https://github.com/wine-mirror), the "Optolith.exe" will work fine on e.g. Arch Linux too!
 
 ---
 
