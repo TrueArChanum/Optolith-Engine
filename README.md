@@ -290,13 +290,16 @@ This would bring the Optolith ecosystem and Penetrizzel closer together.
 
 ---
 
-## 📦 Standalone Games
+<details>
+<summary>  📦 Standalone Games </summary>
 
 Although the games are currently integrated into Optolith Engine, the long-term intention is to make individual games available as standalone applications wherever practical.
 
 This means that games such as Hyperwurm is back! and Twilight Chess can exist independently of the larger interconnected experience.
 
 The integrated RPG experience, however, remains a central part of the engine's original vision.
+
+</details>
 
 ---
 
