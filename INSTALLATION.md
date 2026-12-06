@@ -22,6 +22,7 @@ Open a Terminal in the Root folder and run one of these gcc-commands (...idk how
 
 ## 🐧 Linux Build
 
+```bash
 gcc \
 -O3 -flto=16 -DNDEBUG -march=native \
 -Wall -Wextra -Wunsafe-loop-optimizations -Wstrict-overflow \
@@ -61,11 +62,13 @@ thirdparty/lz4/lz4.c thirdparty/lz4/lz4frame.c thirdparty/lz4/xxhash.c thirdpart
 -lm -lGL -lGLEW -llz4 \
 -s \
 -o Optolith
+```
 
 ---
 
 ## 🪟 Windows 11 Build
 
+```bash
 x86_64-w64-mingw32-gcc \
 -O3 -flto=16 -DNDEBUG -march=native \
 -Wall -Wextra \
@@ -107,6 +110,7 @@ thirdparty/lz4/lz4.c thirdparty/lz4/lz4frame.c thirdparty/lz4/xxhash.c thirdpart
 -static-libgcc -static-libstdc++ \
 -s \
 -o Optolith.exe
+```
 
 ---
 
@@ -118,11 +122,15 @@ Open a Terminal in the ROOT-folder an run:
 
 //NOTE: do not forget to make the "run.sh" executable!
 
+```bash
 ./run.sh
+```
 
 or
 
+```bash
 ./Optolith
+```
 
 //If u were able to fix Linux-ABI-Hell...
 
