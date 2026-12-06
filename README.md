@@ -29,6 +29,8 @@ Each game has its own mechanics, identity and gameplay, yet they coexist within 
 
 The ultimate idea is to create an interconnected collection of games, with the RPG serving as the central hub that connects them all.
 
+---
+
 </details>
 
 **One engine. Multiple games. One interconnected world.**
@@ -103,6 +105,8 @@ The engine currently contains several games at different stages of development.
 | **Slotmachine Game** | Slot machine simulator | Complete · Primitive |
 | **Clanker Coin** | Stock market simulator | Complete · Primitive |
 | **RPG Game** | 2D top-down real-time RPG | Incomplete |
+
+---
 
 <details>
 <summary>  🔍 A closer look... </summary>
