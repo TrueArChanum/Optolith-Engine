@@ -320,7 +320,7 @@ See license for the applicable terms.
 
 Third-party libraries retain their respective licenses and copyrights. Refer to the accompanying license documentation for details.
 
-- [Credits.txt](Optolith_Engine/Credits.txt)
+- [Credits.txt](Optolith_Engine/Credits.txt) 💖
 - [LICENSE.Electron.txt](Optolith_Engine/LICENSE.Electron.txt)
 - [LICENSE.GLEW..txt](Optolith_Engine/LICENSE.GLEW..txt) // ? typo ? xD
 - [LICENSE.SDL2..txt](Optolith_Engine/LICENSE.SDL2..txt)
