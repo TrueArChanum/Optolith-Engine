@@ -14,7 +14,7 @@ Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Eng
 
 ---
 
-Check out the "main.c" for additional options to build the engine.
+Check out the [main.c](https://github.com/TrueArChanum/Optolith-Engine/tree/main/Optolith_Engine/main.c) for additional options to build the engine.
 
 Open a Terminal in the Root folder and run one of these gcc-commands (...idk how to build it on Windows xD ).
 
