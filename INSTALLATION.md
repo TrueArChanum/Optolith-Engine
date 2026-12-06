@@ -8,7 +8,7 @@ Optolith-Engine/Optolith_Engine
 
 B) Download the Asset.pak:
 
-**[🦠 ☢️ Download the latest release](https://github.com/TrueArChanum/Penetrizzel/releases/latest)**
+**[🦠 ☢️ Download the latest release](https://github.com/TrueArChanum/Optolith-Engine/releases/latest)**
 
 Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Engine!
 
