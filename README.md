@@ -181,18 +181,18 @@ Hold **ESC** to terminate, while being ingame.\
 
 WASD or Arrow Keys to move around.
 
-**Launch Minigames:**
+🎲 **Launch Minigames:**
 
 - **F6 Key** → Kingdom
 - **F7 Key** → Shaia
 - **F8 Key** → Death Metzler
 
-**While being in Death Metzler:**
+🪓 **While being in Death Metzler:**
 
 - **F8 Key** → Stop Time, start Editor-Mode
 - **F1 & F2Key** → Editor // sadly full of BUGs still :I
 
-**While being in Shaia (Hm...that sounds wrong...):**
+💗 **While being in Shaia (Hm...that sounds wrong...):**
 
 - **WASD** → Movement
 - Double-Tap **LEFT/RIGHT** to perform a "Shield-Charge".
@@ -201,7 +201,8 @@ WASD or Arrow Keys to move around.
 - **K** → Hold to RUN
 - **SPACE** → Jump
 
-> //NOTE: Shaja can do "Shinespark" (RUN until full speed, then crouch to charge) and some other Super-Metroid "Tricks" (e.g. Walljump).
+> //NOTE: Shaja can do "Shinespark" (RUN until full speed, then crouch to charge)
+> and some other Super-Metroid "Tricks" (e.g. Walljump).
 
 ### 🖱️ Mouse
 
