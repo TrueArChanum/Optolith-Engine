@@ -104,7 +104,8 @@ The engine currently contains several games at different stages of development.
 | **Clanker Coin** | Stock market simulator | Complete · Primitive |
 | **RPG Game** | 2D top-down real-time RPG | Incomplete |
 
-### A closer look
+<details>
+<summary>  🔍 A closer look... </summary>
 
 🪱 **Hyperwurm is back!**
 
@@ -139,6 +140,8 @@ A stock market simulation game. Currently functional, but still primitive.
 A 2D top-down, real-time RPG featuring a unique, wound-based combat system.
 
 The RPG is intended to be the central experience connecting the other games.
+
+</details>
 
 ---
 
