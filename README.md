@@ -200,7 +200,7 @@ WASD or Arrow Keys to move around.
 - **WASD** → Movement
 - Double-Tap **LEFT/RIGHT** to perform a "Shield-Charge".
 - **H** → Spark-Attack
-> // Shaia still does not have any Attack animations...
+> //NOTE: Shaia still does not have any Attack animations...
 - **J** → Guard
 - **K** → Hold to RUN
 - **SPACE** → Jump
@@ -224,7 +224,7 @@ Gamepad is still experimental (try it out).
 
 **[🦠 ☢️ Download the latest release of the Assets.pak](https://github.com/TrueArChanum/Optolith-Engine/releases/latest)**
 
-//NOTE: Do unzip the Assets.pak
+> //NOTE: Do unzip the Assets.pak
 
 | Image | Size |
 | --- | --- |
@@ -241,7 +241,8 @@ Optolith Engine is a custom-developed engine rather than a game built around an 
 The current codebase includes:
 
 - C (and minimal C++ components; mostly for the STEAM-API wrapper, 'cause... n1 can rly understand C++, right? ...)
-- SDL2 and its associated multimedia libraries  //NOTE: did not up to SDL3, yet, cause i am lazy...
+- SDL2 and its associated multimedia libraries
+> //NOTE: did not up to SDL3, yet, cause i am too lazy...
 - OpenGL rendering (GLEW)
 - Custom game-state management
 - Custom gameplay systems and mechanics
