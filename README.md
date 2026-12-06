@@ -1,11 +1,11 @@
-# ⛧ Optolith Engine  //NOTE: 🏗️ UNDER CONSTRUCTION! 🚧
+# ⛧ Optolith Engine
 
 <p align="center">
   <strong>A world of games within a world of games.</strong>
 </p>
 
 <p align="center">
-  <strong>UNDER CONSTRUCTION</strong>
+  <strong>**UNDER CONSTRUCTION**</strong>
   <br>
   Development currently paused.
 </p>
