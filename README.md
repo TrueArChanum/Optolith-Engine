@@ -4,10 +4,6 @@
 ---
 
 <p align="center">
-  <strong>A world of games within a world of games.</strong>
-</p>
-
-<p align="center">
   🚧 <strong>**UNDER CONSTRUCTION**</strong> 🏗️
   <br>
   Development currently paused.
