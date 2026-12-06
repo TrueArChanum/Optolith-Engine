@@ -36,7 +36,7 @@ The ultimate idea is to create an interconnected collection of games, with the R
 <details>
 <summary>  🧮 Some statistics </summary>
 
-**Optolith-Engine Version 0.31** //TODO: properly generated report via "cloc".
+**Optolith-Engine Version 0.31** > //TODO: properly generated report via "cloc".
 
 #### Lines of Code * Optolith Engine
 
