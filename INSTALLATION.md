@@ -12,6 +12,14 @@
 
 Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Engine!
 
+### C) Install dependencies, if u wanna build it: ###
+
+e.g.
+
+```bash
+sudo pacman -S sdl2 sdl2_mixer sdl2_ttf sdl2_image
+```
+
 ---
 
 Check out the [main.c](https://github.com/TrueArChanum/Optolith-Engine/tree/main/Optolith_Engine/main.c) for additional options to build the engine.
