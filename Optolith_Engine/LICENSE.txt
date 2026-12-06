@@ -1,0 +1,513 @@
+LicenseRef-proprietary-license
+---------------------------------------------------------------------------
+
+This product includes third‑party libraries:
+
+- SDL2, SDL_image, SDL_ttf, SDL_mixer
+  Licensed under the zlib license
+
+- GLEW (OpenGL Extension Wrangler Library)
+  Licensed under the BSD 3‑Clause license
+
+- LZ4 (Extremely Fast Compression algorithm)
+  Licensed under the BSD 2-Clause License
+
+Proprietary Software License Agreement:
+---------------------------------------------------------------------------
+
+Copyright (c) 2025 "Whyvna Züafgre" a.k.a. "ArChanum" or "TrueArChanum"
+All rights reserved.
+
+This software and its source code are proprietary and confidential.
+
+By using this software, you agree to the following terms:
+
+1. Grant of Use
+   - You are granted a non-exclusive, non-transferable right to use the
+     compiled binaries of this software for personal or commercial purposes,
+     as permitted by the author.
+   - Access to the source code is restricted and may not be shared,
+     modified, or redistributed without explicit written permission.
+
+2. Restrictions
+   - You may not copy, modify, distribute, sublicense, or reverse engineer
+     the source code.
+   - You may not remove or alter copyright notices.
+
+3. Ownership
+   - The author retains full ownership of the software and its source code.
+   - No rights are transferred to you beyond the limited usage rights
+     described above.
+
+4. Termination
+   - Any violation of these terms will result in immediate termination of
+     your right to use the software.
+
+5. Governing Law
+   - This license shall be governed by the laws of Germany.
+
+---------------------------------------------------------------------------
+End of License
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* //TODO
+
+...or ?
+
+MIT License ...?
+
+
+
+Copyright (c) 2025 ArChanum
+
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+of this software and associated documentation files (the "Software"), to deal
+
+in the Software without restriction, including without limitation the rights
+
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+
+copies of the Software, and to permit persons to whom the Software is
+
+furnished to do so, subject to the following conditions:
+
+
+
+The above copyright notice and this permission notice shall be included in all
+
+copies or substantial portions of the Software.
+
+
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+
+SOFTWARE.
+
+
+
+This project was developed with assistance from Microsoft Copilot and Grok.
+
+Distributed under the MIT License. See individual source files for SPDX headers.
+
+
+
+
+
+
+
+
+
+
+// TODO:
+
+
+#!/bin/bash
+
+
+
+HEADER="/*
+
+* SPDX-License-Identifier: MIT
+
+* Copyright (c) 2025 Your Name
+
+* This file is part of MyGameProject.
+
+*
+
+* Thanks to Microsoft Copilot for guidance during development and Grok for additional input.
+
+* Licensed under the MIT License. See LICENSE.txt for details.
+
+*/"
+
+
+
+# Loop through all .c and .h files
+
+find . -type f \( -name "*.c" -o -name "*.h" \) | while read -r file; do
+
+    # Check if the file already contains the SPDX line
+
+    if ! grep -q "SPDX-License-Identifier: MIT" "$file"; then
+
+        echo "Adding header to $file"
+
+        tmpfile=$(mktemp)
+
+        echo "$HEADER" > "$tmpfile"
+
+        echo "" >> "$tmpfile"
+
+        cat "$file" >> "$tmpfile"
+
+        mv "$tmpfile" "$file"
+
+    else
+
+        echo "Header already present in $file"
+
+    fi
+
+done
+
+
+
+  Save the script as add_headers.sh in your project root.
+
+  Make it executable and RUN…
+
+
+
+
+
+
+
+
+Where to Place It
+
+Put LICENSE.txt in the root of your project.
+Mention it in your README.md.
+
+
+
+
+
+
+README.md
+
+
+
+🎮 MyGameProject
+
+A cross-platform game built with SDL2 and WebAssembly, running inside an Electron browser. Written in C and JavaScript, with all libraries handcrafted for performance and portability.
+
+🚀 Features
+
+SDL2-based rendering and input
+WASM compilation via Emscripten
+Electron shell for desktop deployment
+Custom-built libraries (no external dependencies)
+🛠 Installation
+
+Linux (AppImage)
+
+chmod +x MyGameProject.AppImage
+
+./MyGameProject.AppImage
+
+
+
+Windows (Installer)
+
+Double-click the installer .exe and follow the setup instructions.
+
+Build from Source
+
+npm install
+
+npm run build
+
+npm run start
+
+
+
+📦 Packaging
+
+Linux: AppImage via electron-builder
+Windows: Installer via electron-builder with NSIS
+Source: Available in /src with over 100 .c, .h, and .js files
+📜 License
+
+This project is licensed under the MIT License.
+
+
+
+SPDX identifier: MIT
+
+🙏 Credits
+
+Developed by [Your Name] in 2025.
+
+Special thanks to:
+
+Microsoft Copilot for development guidance
+Grok AI for additional input
+💬 Contact
+
+For feedback, bug reports, or collaboration:
+
+Email: yourname@example.com
+GitHub: 123
+
+
+
+
+
+
+🛠 What You’ll Need to Do
+
+Create a GitHub account (if you haven’t already).
+Push your project with:
+README.md
+LICENSE.txt
+Source code
+Build instructions
+Apply for GitHub Sponsors:
+Go to GitHub Sponsors
+
+Fill out your profile and payment info
+
+Set up sponsor tiers (optional)
+  Promote your repo:
+
+Share on social media, Reddit, Discord, etc.
+Mention it in your game’s splash screen or credits
+
+
+
+
+
+
+
+
+🖼️ How to Add a Splash Screen in Electron Before Game Launch
+
+✅ Step-by-Step Strategy
+
+Modify your HTML/JS entry point:
+Show a splash screen (image or styled div) when the app loads.
+Hide it and launch the WASM game only after the user clicks “Start”.
+Create a splash container in your HTML:
+
+
+<div id="splash-screen">
+
+  <img src="assets/splash.png" alt="MyGameProject Logo" />
+
+  <p>Built with help from Microsoft Copilot and Grok AI</p>
+
+  <button id="start-button">Click to Start</button>
+
+</div>
+
+
+
+Style it with CSS:
+
+
+
+#splash-screen {
+
+  position: absolute;
+
+  top: 0; left: 0;
+
+  width: 100%; height: 100%;
+
+  background-color: #000;
+
+  color: #fff;
+
+  text-align: center;
+
+  padding-top: 20%;
+
+  font-family: sans-serif;
+
+}
+
+
+
+Handle the button click in JavaScript:
+
+
+
+document.getElementById('start-button').addEventListener('click', () => {
+
+  document.getElementById('splash-screen').style.display = 'none';
+
+  startGame(); // Your WASM game launch function
+
+});
+
+
+
+“Developed with assistance from Microsoft Copilot and Grok” //but NO logos!
+
+
+
+
+
+
+
+🧹 Stripping Symbols: Best Practice for WASM
+
+Why strip symbols?
+
+🔒 Security: Removes function names and debug info that could reveal internal logic.
+📦 Size: Reduces binary size, improving load times.
+🚀 Performance: Smaller binaries are faster to parse and execute.
+How to strip symbols with Emscripten: Use these flags during compilation:
+
+
+
+emcc -O3 -s WASM=1 -s ALLOW_MEMORY_GROWTH=1 -s ASSERTIONS=0 -s DEMANGLE_SUPPORT=0 -s SAFE_HEAP=0 -s STACK_OVERFLOW_CHECK=0 -s DISABLE_EXCEPTION_CATCHING=1 -s EXPORT_NAME="MyGame" -s MODULARIZE=1 -s SINGLE_FILE=1 -s ENVIRONMENT="web" -s FILESYSTEM=0 -s EXIT_RUNTIME=0 -s STANDALONE_WASM -s DYNAMIC_EXECUTION=0 -s MINIMAL_RUNTIME=1 -s LINKABLE=0 -s LLD_REPORT_UNDEFINED -s RESERVED_FUNCTION_POINTERS=0
+
+
+
+And optionally:
+
+
+
+emcc ... -g0 --strip-debug
+
+
+
+This disables debug info and strips symbols.
+
+
+
+
+
+
+
+🕵️‍♂️ Watermarking Your WASM Binary
+
+Yes, you can embed a watermark — here are two ways:
+
+1. Plaintext Signature
+
+Insert a unique string into your C code:
+
+
+
+const char *watermark = "MyGameProject – Built by XYZ with assistance of Copilot & Grok - 2025";
+
+
+
+This will be embedded in the binary and visible via hex inspection or strings.
+
+2. Hex Signature
+
+Use a unique byte pattern:
+
+
+
+
+
+const unsigned char watermark[] = {0xDE, 0xAD, 0xBE, 0xEF, 0xC0, 0xDE};
+
+
+
+You can later scan for this pattern to verify authenticity.
+
+
+
+✅ How to Keep Your Watermark in the Binary
+
+To ensure your watermark survives optimization, you need to reference it in a way that prevents the compiler from discarding it.
+
+🔒 Safe Techniques:
+
+Print it once (even conditionally):
+if (false) printf("%s", watermark);
+
+
+
+This tricks the compiler into keeping the string, even though it won't be executed.
+
+Use __attribute__((used)) (GCC/Clang/Emscripten):
+__attribute__((used)) const char *watermark = "MyGameProject - Built with Copilot & Grok - 2025";
+
+
+
+This tells the compiler explicitly: “don’t remove this.”
+
+
+
+
+
+🧠 Pro Tip
+
+After compiling, run:
+
+
+
+strings yourgame.wasm | grep Copilot
+
+
+
+
+
+✅ Final Production-Ready Checklist for Your SDL2 + Electron + WASM Game
+
+🧱 Build & Optimization
+
+[x] Compile with -O3 or -Oz for performance and size.
+[x] Strip debug symbols (-g0, --strip-debug) to reduce footprint.
+[x] Embed a watermark or signature in the WASM binary (and verify it survives optimization).
+[x] Minify and bundle your Electron frontend assets.
+🔐 Security & Integrity
+
+[x] Digitally sign your Windows installer (signtool.exe) and optionally your AppImage.
+[x] Use HTTPS for any external resources or updates.
+[x] Disable unnecessary Electron features (e.g., nodeIntegration, remote) for security.
+📜 Licensing & Attribution
+
+[x] Include LICENSE.txt with SPDX-compliant headers in source files.
+[x] Add acknowledgments in splash screen, About dialog, and README.
+[x] Respect third-party trademarks (no logos without permission).
+📦 Packaging & Distribution
+
+[x] Use electron-builder to create platform-specific builds.
+[x] Include README, LICENSE, and version info in your packages.
+[x] Test installers on clean systems (VMs or containers).
+🧪 Testing & QA
+
+[x] Run the game on multiple platforms (Windows, Linux, browser).
+[x] Test edge cases: resolution changes, input devices, performance spikes.
+[x] Validate WASM loading and fallback behavior.
+📣 Community & Monetization
+
+[x] Set up a GitHub repo with Sponsors enabled.
+[x] Add a website or landing page with download links.
+[x] Promote on forums, Discord, Reddit, and indie game platforms.
+
+
+*/
