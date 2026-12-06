@@ -1,0 +1,62 @@
+🛠️ Optolith – Built by ArChanum with assistance of 🤖 Copilot & 🧠 Grok – 2025 & 2026
+
+Credits
+-------
+
+Development:
+
+- ArChanum (Lead Developer)
+
+Technology:
+
+- SDL2, SDL_image, SDL_ttf, SDL_mixer (zlib license)
+- GLEW (BSD 3-Clause License)
+- LZ4  (BSD 2-Clause License)
+
+Special Thanks:
+
+Assets under the LICENSE.Shaia.txt:
+
+picopico256 (Ruin Runners Shaia)
+
+Assets under the CC0 1.0 or CC BY 3.0 license:
+
+MedicineStorm (Dungeon Crawl 32x32 tiles supplemental)
+Game Developer Studio (Fruits)
+SomebodyLarr (Bell)
+Cougarmint (Slot Machine Resource Pack)
+BizmasterStudios (RPG Crafting Material Icons)
+
+nene (Boss Battle #2 & [Symphonic Metal], Boss Battle #5 [8-bit], Long Away Home [8bit], Theme Song [8-bit], True Love [Epic Orchestral], Beautiful Forest [Orchestra], Adventure Intro Title [Cinematic, Epic], Leap [8bit], Night of the Streets [Horror/Suspense], Opening Theme [Action/Suspense], Fall of Nightmares [Epic, Orchestral], Evil Approach, Opening theme, Ending Scene)
+Alexandr Zhelanov, Vitalezzz, Tausdei, nene [Heart of Machine]
+
+yd (Background space track, Desert theme, Dungeon Ambience)
+
+jkfite01 (Funeral March (8-bit), Victory!)
+
+syncopika (forest, happy tune)
+
+HorrorPen (Lonely Witch, Red Curtain)
+
+Kistol (Snowfall)
+
+lasercheese (Space (orchestral), https://soundcloud.com/laserost)
+
+CleytonKauffman (Underwater Theme)
+
+TAD (Vampire's Piano)
+
+Mr.Pfunked (Cave Theme)
+
+calm bgm (syncopika)
+
+lead (Tyvm for debugging help in "Hyperwurm is back!")
+
+
+Otto Halmén (Death Is Just Another Path)
+
+Joth (Eye of the Storm)
+
+Scrabbit (World Map)
+
+AntumDeluge (pigeon, Onno Timmerman, Jordan Irwin)
