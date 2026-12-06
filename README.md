@@ -174,42 +174,46 @@ This is the foundation of the interconnected-game concept.
 
 ##  🎮  Controls
 
-⌨️
-Hold **ESC** to terminate, while being ingame.
+
+## 🎮 Controls
+
+### ⌨️ Keyboard
+
+Hold **ESC** to terminate, while being ingame.\
 **SPACE** to trigger Menu.
 
 WASD or Arrow Keys to move around.
 
-Launch Minigames:
-F6 Key  -> Kingdom 
-F7 Key  -> Shaia
-F8 Key  -> Death Metzler
+**Launch Minigames:**
 
-While being in Death Metzler:
+- **F6 Key** → Kingdom
+- **F7 Key** → Shaia
+- **F8 Key** → Death Metzler
 
-F8 Key  -> Stop Time, start Editor-Mode
-F1 & F2Key  -> Editor // sadly full of BUGs still :I
+**While being in Death Metzler:**
 
-While being in Shaia (Hm...that sounds wrong...):
+- **F8 Key** → Stop Time, start Editor-Mode
+- **F1 & F2Key** → Editor // sadly full of BUGs still :I
 
-WASD -> Movement
-Double-Tap LEFT/RIGHT to perform a "Shield-Charge".
+**While being in Shaia (Hm...that sounds wrong...):**
 
-H -> Spark-Attack // Shaia still does not have any Attack animations... // TODO
-J -> Guard
-K -> Hold to RUN
-SPACE -> Jump
+- **WASD** → Movement
+- Double-Tap **LEFT/RIGHT** to perform a "Shield-Charge".
+- **H** → Spark-Attack // Shaia still does not have any Attack animations... // TODO
+- **J** → Guard
+- **K** → Hold to RUN
+- **SPACE** → Jump
 
-//NOTE: Shaja can do "Shinespark" (RUN until full speed, then crouch to charge) and some other Super-Metroid "Tricks" (e.g. Walljump).
+> //NOTE: Shaja can do "Shinespark" (RUN until full speed, then crouch to charge) and some other Super-Metroid "Tricks" (e.g. Walljump).
 
+### 🖱️ Mouse
 
+- **LMB** to click stuff.
+- **Middle-Mouse-Button** to "scan" a Unit.
+- **RMB** ... uhm... idk what it does rly.
 
-🖱️
-**LMB** to click stuff.
-**Middle-Mouse-Button** to "scan" a Unit.
-**RMB** ... uhm... idk what it does rly.
+### 🎮 Gamepad
 
-🎮
 Gamepad is still experimental (try it out).
 
 ---
