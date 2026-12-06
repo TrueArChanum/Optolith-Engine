@@ -1,218 +1,134 @@
 
-# ⛧ Penetrizzel * Installation Guide
+# ⛧ Optolith-Engine * Installation Guide
 
-This document explains how to install and run Penetrizzel using a physical USB storage device.
+A) Download the full source-code: 
 
-Both Legacy BIOS and UEFI boot modes are supported. // UEFI was pain, man...
+Optolith-Engine/Optolith_Engine
 
-**IMPORTANT:** Penetrizzel uses Flat-Address Storage (FAS). The USB device is not simply a read-only boot medium. Persistent game data is written to the boot device.
 
-**Back up ur data before proceeding\!**
+B) Download the Asset.pak:
 
----
+**[🦠 ☢️ Download the latest release](https://github.com/TrueArChanum/Penetrizzel/releases/latest)**
 
-## 📦 Available Images
-
-Only ONE image is required.
-
-| Image | Boot mode | Size |
-| --- | --- | --- |
-| `disk.img` | Legacy BIOS / CSM | 84 MiB |
-| `uefi.img` | UEFI | 84 MiB |
-
-Choose the image matching ur computer's firmware configuration.
+Unzip/extract the Assets.pak and put it into the ROOT-Folder of the Optolith_Engine!
 
 ---
 
-## ⚠️ Important Safety Information
+Check out the "main.c" for additional options to build the engine.
 
-Writing an image to a USB storage device overwrites existing data.
-Penetrizzel also uses the boot device for persistent storage.
-Existing data in the relevant storage area may be overwritten.
-
-**Never use a USB stick containing "valuable" data without making a backup.**
-
-The installation commands below operate on the entire USB device, not an individual partition.
-
-For example:
-
-- `/dev/sdb` = entire USB device.
-- `/dev/sdb1` = first partition.
-
-Use the entire device.
+Open a Terminal in the Root folder and run one of these gcc-commands (...idk how to build it on Windows xD ).
 
 ---
 
-## 🐧 Linux Installation
+## 🐧 Linux Build
 
-### 1\. Identify ur USB device
-
-Connect ur USB stick and execute:
-
-bash
-
-```bash
-lsblk -o NAME,SIZE,MODEL,TRAN,MOUNTPOINTS
-```
-
-Example:
-
-text
-
-```text
-NAME   SIZE MODEL           TRAN MOUNTPOINTS
-sda    1.0T Samsung SSD     sata
-├─sda1 512M
-└─sda2 999G
-sdb   16.0G SanDisk USB     usb
-└─sdb1 16.0G
-```
-
-In this example, the USB device is `/dev/sdb`.
-
-**Ur device name will probably be different\!**
-
-Never blindly copy `/dev/sdb` from this example.
-
-### 2\. Optional: Clear the first 90 MiB    
-
-Penetrizzel uses approximately 84 MiB of storage.
-
-If u want to explicitly clear the first 90 MiB before installation:
-// WARNING "sudo + dd" can (and will) erase all ur stuff!
-
-bash
-
-```bash
-sudo dd if=/dev/zero of=/dev/sd? bs=1M count=90 status=progress conv=fsync  
-```
-
-**Explanation:**
-
-- `if=/dev/zero`: Source of zero bytes.
-- `of=/dev/sd?`: Target USB device. // Replace "?" with ur drive number of the USB (not ur SDD nor HDD !!!)
-- `bs=1M`: Block size of 1 MiB.
-- `count=90`: Write 90 blocks.
-- `status=progress`: Display progress.
-- `conv=fsync`: Flush output before completion.
-
-This operation clears the first 90 MiB (94,371,840 bytes).
-
-**This step is optional.** // I had issues in the past with my Genesis SRAM savegames; but i think this step is not necessary anymore now.
-
-### 3\. Write the boot image    // only ONE variant is needed!
-
-Choose the appropriate command.
-
-#### Legacy BIOS / CSM
-
-bash
-
-```bash
-sudo dd if=disk.img of=/dev/sd? bs=4M status=progress conv=fsync
-```
-
-#### UEFI
-
-bash
-
-```bash
-sudo dd if=uefi.img of=/dev/sd? bs=4M status=progress conv=fsync
-```
-
-Replace `/dev/sd?` with ur actual USB device.
-
-Wait until `dd` finishes.
-
-Do not disconnect the USB stick while writing.
-
-### 4\. Boot Penetrizzel
-
-1. Safely disconnect the USB device.
-2. Insert it into the target computer.
-3. Enter the computer's boot menu.
-4. Select the USB storage device.
-
-For `disk.img`, enable Legacy BIOS / CSM boot if necessary.
-
-For `uefi.img`, use UEFI boot mode.
-
-Enjoy Penetrizzel\! ⛧
+gcc \
+-O3 -flto=16 -DNDEBUG -march=native \
+-Wall -Wextra -Wunsafe-loop-optimizations -Wstrict-overflow \
+-Wl,-rpath,'$ORIGIN' \
+main.c SDL.c rules.c combat_menu.c chunk.c log.c ai.c render.c \
+movement.c map.c terrain_types.c tile.c chunk_manager.c terrain_render.c SDL_colors.c \
+monster_spawner.c input.c game_state.c xp_system.c hero_creation.c gold_system.c \
+projectile.c menu_render.c equip_menu.c armour_menu.c dialog_box.c question_menu.c \
+vendor_menu.c shop_menu.c item.c shop_data.c main_menu.c terrain_blending.c \
+starting_menu.c game_init.c game_loop.c HUD.c music.c boulder.c push.c sprite_renderer.c \
+day_night.c boss.c memguard.c math_utils.c monster.c magic.c affiliation.c \
+effects.c sprite_draw.c camera.c GameStateManager.c StartMenuState.c MainGameState.c \
+clanker_coin.c ClankerGameState.c GameOverState.c GameSession.c house.c house_editor.c \
+stairs.c cave.c InputManager.c OpenGL_context.c OpenGL_init.c OpenGL_texture.c \
+OpenGL_batch.c OpenGL_sprite_batch.c OpenGL_offscreen.c OpenGL_shaders.c \
+frame_time.c renderer_init.c fade_system.c SlotMachineGameState.c slot_machine.c \
+wurm_intro_state.c wurm_ready_state.c wurm_game_map.c neat.c NEATTrainingState.c password.c \
+wurm_starter_menu.c WurmMenuState.c WurmOptionsState.c wurm_game.c WurmGameState.c \
+wurm_achievements.c WurmLeaderState.c \
+chess_game.c ChessGameState.c chess_render.c chess_ai.c chess_intro_state.c chess_network.c \
+KingdomGameState.c kingdom_game.c minimap.c portrait.c shaia_map.c shaia_tile_renderer.c \
+shaia_animations.c shaia_game.c shaia_gameover_state.c shaia_intro_state.c ShaiaGameState.c \
+shaia_ai.c shaia_monster.c shaia_slopes.c shaia_attacks.c shaia_attack_data.c shaia_rules.c \
+shaia_HUD.c LightSource.c LightingSystem.c ShadowSystem.c \
+asset_utils.c asset_loader.c asset_packer.c asset_manager.c \
+metzler_door.c metzler_materials.c metzler_triggers.c metzler_game.c metzler_physics.c \
+metzler_weapons.c MetzlerGameState.c metzler_player.c metzler_world.c metzler_actors.c \
+metzler_geometry.c metzler_render_sprites.c metzler_ai.c metzler_hud.c metzler_render_world.c \
+metzler_animations.c metzler_lighting.c metzler_segs.c metzler_bsp.c \
+metzler_sound_events.c metzler_map_loader.c metzler_collision.c metzler_mat4.c metzler_thinkers.c \
+metzler_editor_rebuild.c metzler_editor_ops.c metzler_editor_ui.c metzler_editor_tools.c \
+metzler_editor_2d.c MetzlerEditorState.c metzler_editor.c metzler_map_format.c \
+metzler_editor_topology.c metzler_editor_sectors.c metzler_editor_sector_assign.c \
+steam_wrapper_stub.c \
+thirdparty/lz4/lz4.c thirdparty/lz4/lz4frame.c thirdparty/lz4/xxhash.c thirdparty/lz4/lz4hc.c \
+-lSDL2 -lSDL2_mixer -lSDL2_ttf -lSDL2_image \
+-lm -lGL -lGLEW -llz4 \
+-s \
+-o Optolith
 
 ---
 
-## 🪟 Windows 11 Installation   // ...who is even still using this? xD
+## 🪟 Windows 11 Build
 
-The easiest method is using balenaEtcher.
-
-Download:
-
-https://etcher.balena.io/
-
-### 1\. Prepare the USB device
-
-Connect ur USB stick.
-
-**WARNING:** All existing data on the selected target device may be destroyed.
-
-### 2\. Select the image
-
-Open balenaEtcher.
-
-Choose one of the following:
-
-- `disk.img` — Legacy BIOS.
-- `uefi.img` — UEFI.
-
-### 3\. Select the target device
-
-Carefully select ur USB storage device.
-
-Verify its model and capacity before proceeding.
-
-### 4\. Flash the image
-
-Click **Flash\!**
-
-Wait until the writing and verification process has completed.
-
-### 5\. Boot
-
-Safely eject the USB device.
-
-Insert it into the target computer and select it through the firmware boot menu.
-
-**Note:** Windows may display a message asking u to format the USB device after writing the image. Do NOT format it. This is expected when Windows encounters an unfamiliar disk laut.
-
----
-
-## 🖥️ Running Penetrizzel without a physical USB stick
-
-U can also run Penetrizzel through QEMU.
-
-See [QEMU.md](QEMU.md) for the recommended BIOS and UEFI configurations.
+x86_64-w64-mingw32-gcc \
+-O3 -flto=16 -DNDEBUG -march=native \
+-Wall -Wextra \
+-I/usr/x86_64-w64-mingw32/include/SDL2 \
+main.c SDL.c rules.c combat_menu.c chunk.c log.c ai.c render.c \
+movement.c map.c terrain_types.c tile.c chunk_manager.c terrain_render.c SDL_colors.c \
+monster_spawner.c input.c game_state.c xp_system.c hero_creation.c gold_system.c \
+projectile.c menu_render.c equip_menu.c armour_menu.c dialog_box.c question_menu.c \
+vendor_menu.c shop_menu.c item.c shop_data.c main_menu.c terrain_blending.c \
+starting_menu.c renderer_init.c game_init.c game_loop.c HUD.c music.c boulder.c push.c \
+day_night.c boss.c memguard.c math_utils.c monster.c magic.c affiliation.c \
+effects.c sprite_draw.c camera.c GameStateManager.c StartMenuState.c MainGameState.c \
+clanker_coin.c ClankerGameState.c GameOverState.c GameSession.c house.c house_editor.c \
+stairs.c cave.c InputManager.c sprite_renderer.c OpenGL_context.c OpenGL_init.c OpenGL_texture.c \
+OpenGL_batch.c OpenGL_sprite_batch.c OpenGL_offscreen.c fade_system.c OpenGL_shaders.c \
+frame_time.c SlotMachineGameState.c slot_machine.c wurm_game.c WurmGameState.c \
+wurm_achievements.c WurmLeaderState.c \
+wurm_intro_state.c wurm_ready_state.c wurm_game_map.c neat.c NEATTrainingState.c password.c \
+chess_game.c ChessGameState.c chess_render.c chess_ai.c chess_intro_state.c chess_network.c \
+KingdomGameState.c kingdom_game.c minimap.c portrait.c shaia_map.c shaia_tile_renderer.c \
+shaia_animations.c shaia_game.c shaia_gameover_state.c shaia_intro_state.c ShaiaGameState.c \
+shaia_ai.c shaia_monster.c shaia_slopes.c shaia_attacks.c shaia_attack_data.c shaia_rules.c \
+shaia_HUD.c LightSource.c LightingSystem.c ShadowSystem.c wurm_starter_menu.c WurmMenuState.c \
+WurmOptionsState.c asset_utils.c asset_loader_win32.c asset_packer_win32.c asset_manager.c \
+metzler_door.c metzler_materials.c metzler_triggers.c metzler_game.c metzler_physics.c \
+metzler_weapons.c MetzlerGameState.c metzler_player.c metzler_world.c metzler_actors.c \
+metzler_geometry.c metzler_render_sprites.c metzler_ai.c metzler_hud.c metzler_render_world.c \
+metzler_animations.c metzler_lighting.c metzler_segs.c metzler_bsp.c \
+metzler_sound_events.c metzler_map_loader.c metzler_collision.c metzler_mat4.c metzler_thinkers.c \
+metzler_editor_rebuild.c metzler_editor_ops.c metzler_editor_ui.c metzler_editor_tools.c \
+metzler_editor_2d.c MetzlerEditorState.c metzler_editor.c metzler_map_format.c \
+metzler_editor_topology.c metzler_editor_sectors.c metzler_editor_sector_assign.c \
+steam_wrapper_stub.c \
+thirdparty/lz4/lz4.c thirdparty/lz4/lz4frame.c thirdparty/lz4/xxhash.c thirdparty/lz4/lz4hc.c \
+-L/usr/x86_64-w64-mingw32/lib \
+-lmingw32 -lSDL2main -lSDL2 \
+-lSDL2_mixer -lSDL2_ttf -lSDL2_image \
+-lopengl32 -lglew32 -lws2_32 -lm -llz4 \
+-static-libgcc -static-libstdc++ \
+-s \
+-o Optolith.exe
 
 ---
 
-## 🔐 Persistent Storage & Game Saves
+Open a Terminal in the ROOT-folder an run:
 
-Penetrizzel uses Flat-Address Storage (FAS). // ...i think i should mention this more often...
+---
 
-The boot device also stores persistent game data, including:
+## 🐧 RUN on Linux
 
-- Hyper_Wurm high scores.
-- SEGA Genesis game data and SRAM.
-- Other persistent application data.
+./run.sh
 
-Persistent data is written during:
+or
 
-- Reboot.
-- Shutdown.
-- F2 Kernel Soft-reset.
+./Optolith
 
-**IMPORTANT:** This is not a harmless read-only boot image.
+//If u were able to fix Linux-ABI-Hell...
 
-Please back up ur USB device regularly.
+---
+
+## 🪟 Run on Windows 11
+
+./Optolith.exe
 
 ---
 
