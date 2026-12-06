@@ -1,0 +1,80 @@
+{
+  "name": "Optolith-Engine-Electron-Wrapper",
+  "version": "0.2.0",
+  "description": "Game Engine, written in C, built with WebAssembly and Electron.",
+  "author": "ArChanum",
+  "main": "main.js",
+
+  "scripts": {
+    "start": "NODE_ENV=development electron --enable-features=SharedArrayBuffer .",
+    "build": "electron-builder"
+  },
+
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.13.3"
+  },
+
+  "build": {
+    "appId": "com.retro.sdl2game",
+    "productName": "Optolith",
+
+    "files": [
+      "**/*"
+    ],
+
+    "extraResources": [
+      {
+        "from": "preload.js",
+        "to": "preload.js"
+      },
+      {
+        "from": "Assets.pak",
+        "to": "Assets.pak"
+      },
+      {
+        "from": "game",
+        "to": "game"
+      }
+    ],
+
+    "asar": true,
+
+    "asarUnpack": [
+      "Assets.pak"
+    ],
+
+    "directories": {
+      "buildResources": "build"
+    },
+
+    "icon": "build/icon.png",
+
+    "linux": {
+      "target": "AppImage",
+      "category": "Game"
+    },
+
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Optolith"
+    },
+
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.icns"
+    }
+  }
+}

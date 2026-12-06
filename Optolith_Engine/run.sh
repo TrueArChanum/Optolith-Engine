@@ -1,0 +1,2 @@
+#!/bin/sh
+LD_LIBRARY_PATH="$(dirname "$0")" exec "$(dirname "$0")/Optolith"
