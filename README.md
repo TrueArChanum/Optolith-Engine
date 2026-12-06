@@ -79,7 +79,7 @@ All respective third-party copyrights and trademarks remain with their original 
 
 This video is intended solely as a demonstration of the engine's current development progress.
 
-//NOTE: no cuts were made in this video! Engine Version 0.31
+> //NOTE: no cuts were made in this video! Engine Version 0.31
 
 ---
 
@@ -179,7 +179,7 @@ This is the foundation of the interconnected-game concept.
 
 ### ⌨️ Keyboard
 
-Hold **ESC** to terminate, while being ingame.\
+Hold **ESC** to terminate, while being ingame.
 **SPACE** to trigger Menu.
 
 WASD or Arrow Keys to move around.
@@ -199,7 +199,8 @@ WASD or Arrow Keys to move around.
 
 - **WASD** → Movement
 - Double-Tap **LEFT/RIGHT** to perform a "Shield-Charge".
-- **H** → Spark-Attack // Shaia still does not have any Attack animations... // TODO
+- **H** → Spark-Attack
+> // Shaia still does not have any Attack animations...
 - **J** → Guard
 - **K** → Hold to RUN
 - **SPACE** → Jump
