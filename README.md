@@ -1,4 +1,7 @@
-# ⛧ Optolith Engine
+
+<img width="757" height="96" alt="Optolith_Banner" src="https://github.com/user-attachments/assets/d9a2148a-8999-4cc6-b97e-8d61590fe76e" />
+
+---
 
 <p align="center">
   <strong>A world of games within a world of games.</strong>
