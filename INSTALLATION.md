@@ -116,6 +116,8 @@ Open a Terminal in the ROOT-folder an run:
 
 ## 🐧 RUN on Linux
 
+//NOTE: do not forget to make the "run.sh" executable!
+
 ./run.sh
 
 or
