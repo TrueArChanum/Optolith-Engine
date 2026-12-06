@@ -79,7 +79,7 @@ All respective third-party copyrights and trademarks remain with their original 
 
 This video is intended solely as a demonstration of the engine's current development progress.
 
-//NOTE: no cuts were made in this video!
+//NOTE: no cuts were made in this video! Engine Version 0.31
 
 ---
 
