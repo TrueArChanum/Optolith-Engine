@@ -137,7 +137,8 @@ The RPG is intended to be the central experience connecting the other games.
 
 ---
 
-## 🧩 An interconnected gaming experience
+<details>
+<summary>  🧩 An interconnected gaming experience *click to expand* </summary>
 
 One of the defining concepts behind Optolith Engine is that its games aren't necessarily isolated experiences.
 
@@ -168,6 +169,8 @@ The player doesn't necessarily need to exit the current game and launch another 
 Instead, the game world itself can provide access to other experiences.
 
 This is the foundation of the interconnected-game concept.
+
+</details>
 
 ---
 
