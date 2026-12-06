@@ -250,7 +250,8 @@ The engine has grown considerably over time, with individual games sharing the u
 
 ---
 
-## 🚧 Development Status
+<details>
+<summary>  🚧 Development Status </summary>
 
 <blockquote>
   **Development currently paused.**
@@ -287,6 +288,8 @@ One particularly ambitious future goal is to port Optolith Engine itself to [**P
 The intention is to eventually have the engine run natively on the custom operating system, packaged as a Penetrizzel Native Object (`.pno`).
 
 This would bring the Optolith ecosystem and Penetrizzel closer together.
+
+</details>
 
 ---
 
