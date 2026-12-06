@@ -172,6 +172,20 @@ This is the foundation of the interconnected-game concept.
 
 ---
 
+## 📦 Download & Installation
+
+**[🦠 ☢️ Download the latest release of the Assets.pak](https://github.com/TrueArChanum/Optolith-Engine/releases/latest)**
+
+//NOTE: Do unzip the Assets.pak
+
+| Image | Size |
+| --- | --- | --- |
+| `Assets.pak` | 110 MiB |
+
+Detailed installation instructions: [INSTALLATION.md](INSTALLATION.md)
+
+---
+
 ## 🛠️ Technology
 
 Optolith Engine is a custom-developed engine rather than a game built around an off-the-shelf engine.
