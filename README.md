@@ -34,14 +34,6 @@ The ultimate idea is to create an interconnected collection of games, with the R
 
 ---
 
-## 📰 Source Code Availability  // TODO clean up & upload stuff...
-
-The Optolith Engine source code is currently not publicly distributed.
-
-This repository serves as the official public project page and development overview.
-
----
-
 <details>
 <summary>  🧮 Some statistics </summary>
 
@@ -258,7 +250,7 @@ All rights to the engine and its original source code are reserved by the author
 
 See license for the applicable terms.
 
-- [LICENSE.txt](LICENSE.txt) 
+- [LICENSE.txt](Optolith_Engine/LICENSE.txt) 
 
 Third-party libraries retain their respective licenses and copyrights. Refer to the accompanying license documentation for details.
 
