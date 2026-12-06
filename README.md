@@ -15,7 +15,7 @@
 **Optolith Engine** is a custom-built 2D (and 2.5D) game engine and development environment designed to bring multiple independent games together into one interconnected experience.
 
 <details>
-<summary>  🙊 more yapping... </summary>
+<summary>  🙊 more yapping... **click to read more...** </summary>
 
 Rather than treating every game as an entirely separate application, Optolith integrates its games into a shared environment.
 
