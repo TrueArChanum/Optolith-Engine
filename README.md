@@ -172,9 +172,6 @@ This is the foundation of the interconnected-game concept.
 
 ---
 
-##  🎮  Controls
-
-
 ## 🎮 Controls
 
 ### ⌨️ Keyboard
@@ -225,7 +222,7 @@ Gamepad is still experimental (try it out).
 //NOTE: Do unzip the Assets.pak
 
 | Image | Size |
-| --- | --- | --- |
+| --- | --- |
 | `Assets.pak` | 110 MiB |
 
 Detailed installation instructions: [INSTALLATION.md](INSTALLATION.md)
