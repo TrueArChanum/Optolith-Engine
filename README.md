@@ -35,7 +35,7 @@ The ultimate idea is to create an interconnected collection of games, with the R
 
 **One engine. Multiple games. One interconnected world.**
 
-<img width="1538" height="737" alt="Optolith-Engine" src="https://github.com/user-attachments/assets/fc9d482d-3c83-4d48-b17b-c390792264f1" />
+<img width="400" height="225" alt="Optolith_RPG" src="https://github.com/user-attachments/assets/5333a060-fbfb-4382-9932-157cd9362101" />
 
 ---
 
