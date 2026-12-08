@@ -357,7 +357,6 @@ Optolith Engine is a long-term personal project, developed alongside the Penetri
 <p align="center">
   <strong>OPTOLITH ENGINE</strong>
   <br>
-  <em>One engine. Multiple games. One interconnected world.</em>
   <br><br>
   ⛧
 </p>
