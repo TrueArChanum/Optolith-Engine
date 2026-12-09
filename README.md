@@ -5,7 +5,7 @@
 
 🚧 <strong>**UNDER CONSTRUCTION**</strong> 🏗️
 
-> Development currently paused.
+> Development currently paused...
 
 
 ---
